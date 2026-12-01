@@ -165,6 +165,11 @@ View.prototype = {
         result.children[0].textContent = msg;
         result.classList.remove('hidden');
         result.classList.add('show');
+        const dillyWrapper = document.getElementById('dillyWrapper');
+        if (dillyWrapper) {
+            dillyWrapper.classList.remove('hidden');
+            dillyWrapper.classList.add('show');
+        }
     },
 
     showAllDone() {

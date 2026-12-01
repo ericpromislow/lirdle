@@ -160,7 +160,7 @@ h2.collapsible.show {
   visibility: visible;
 }
 
-h2.collapsible.show span {
+h2.collapsible.show span.orangish {
   border: solid 4px var(--orange);
   padding: 2px 20px 2px 20px;
 }
